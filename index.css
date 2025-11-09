@@ -1,0 +1,206 @@
+/* MENU CHUẨN VNEXPRESS – THEME XANH LÁ */
+.topnav {
+    background: #ffffff;
+    border-bottom: 2px solid #2fa843; /* đường nhấn xanh lá */
+    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.nav-center {
+    max-width: 1050px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    padding: 6px 0;
+}
+
+/* LOGO */
+.logo {
+    font-weight: 800;
+    font-size: 23px;
+    color: #2fa843; /* xanh lá chủ đạo */
+    cursor: pointer;
+    letter-spacing: 0.5px;
+}
+
+/* MENU DANH MỤC */
+.topnav ul {
+    list-style: none;
+    display: flex;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.topnav ul li {
+    padding: 0 14px;
+    position: relative;
+}
+
+/* GẠCH DỌC PHÂN CÁCH */
+.topnav ul li:not(:last-child) {
+    border-right: 1px solid #d7e8da;
+}
+
+/* CHỮ MENU */
+.topnav ul li a {
+    text-decoration: none;
+    display: block;
+    color: #2d402f; /* xanh đậm pha xám */
+    font-weight: 600;
+    font-size: 15px;
+    padding: 10px 0;
+    transition: 0.25s;
+}
+
+/* HOVER */
+.topnav ul li a:hover {
+    background: #2fa843; /* nền chuyển xanh lá */
+    color: #ffffff;
+    border-radius: 4px;
+    padding-left: 14px;
+    padding-right: 14px;
+    .container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+}
+
+/* Tin trái */
+.news-left {
+  width: 25%;
+  background: #f0fff0;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.news-left .news-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.news-left .news-item {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 8px;
+  border-radius: 6px;
+  background: #e6f5d0;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.news-left .news-item:hover {
+  background: #d0f0c0;
+}
+
+.news-left .news-item img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* Tin chính giữa */
+.news-center {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.main-news {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.main-news img {
+  width: 100%;
+  height: auto;
+}
+
+.main-news h2 {
+  margin: 10px;
+  color: #2fa843;
+}
+
+.main-news p {
+  margin: 0 10px 10px 10px;
+  color: #333;
+}
+
+.small-news-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.small-news-item {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  background: #f0fff0;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.small-news-item img {
+  width: 80px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.small-news-item h3 {
+  color: #1b5e20;
+}
+
+.small-news-item:hover {
+  background: #d0f0c0;
+}
+
+/* Tin phải */
+.news-right {
+  width: 25%;
+  background: #f0fff0;
+  border-radius: 12px;
+  padding: 15px;
+}
+
+.news-right h2 {
+  color: #2fa843;
+  margin-bottom: 10px;
+}
+
+.news-right .news-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.news-right .news-item-small {
+  padding: 8px;
+  border-radius: 6px;
+  background: #e6f5d0;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.news-right .news-item-small.hot {
+  background: #ffe6e6;
+}
+
+.news-right .news-item-small:hover {
+  background: #d0f0c0;
+}
+

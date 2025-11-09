@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Tin Tức - Gộp</title>
+    <link rel="stylesheet" href="index.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        #newsDetail {
+            display: none;
+        }
+        .back-btn {
+            cursor: pointer;
+            color: blue;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="topnav">
+  <div class="container nav-center">
+    <a class="logo">Tin Tức vnsearch</a>
+    <ul>
+      <li><a href="#" onclick="goBack()">Trang chủ</a></li>
+      <li><a href="#">Thời sự</a></li>
+      <li><a href="#">Thế giới</a></li>
+      <li><a href="#">Giải trí</a></li>
+      <li><a href="#">Thể thao</a></li>
+      <li><a href="#">Công nghệ</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Thanh điều hướng -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand">Tin Tức</a>
+  </div>
+</nav>
+
+<div class="container mt-4">
+
+    <!-- Danh sách tin tức -->
+    <div id="newsList">
+        <h1 class="mb-4">Tin mới nhất</h1>
+
+        <div class="card mb-3">
+            <img src="https://cdn-new.topcv.vn/unsafe/https://static.topcv.vn/company_logos/Xz0XnDrB416uay5Ugb0bLFQVHKFcVdkL_1692257186____e899760276d6b10d8c66829607d5c48e.jpg" class="card-img-top">
+            <div class="card-body">
+                <h3 class="card-title">Trường công nghệ</h3>
+                <p class="card-text">Trường công nghệ nào xịn nhất hiện nay?</p>
+                <button class="btn btn-primary" onclick="showDetail()">Đọc thêm</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Nội dung chi tiết -->
+    <div id="newsDetail">
+        <span class="back-btn" onclick="goBack()">← Quay lại</span>
+        <h1 class="mt-3">Mindx liệu có làm nên lịch sử?</h1>
+        <img src="data:image/png;base64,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" class="img-fluid my-3">
+        <p>
+           Mùa thu năm 2015, chúng tôi mở những lớp học lập trình đầu tiên trong một căn gác nhỏ đơn sơ, nằm sâu trong con phố Trần Đại Nghĩa (Hà Nội). Khởi đầu là dự án phi lợi nhuận, thầy trò gom góp nhau từng chiếc bàn, chiếc ghế, laptop cho đến phấn bảng. Với chúng tôi, lý do bắt đầu hành trình gian nan ấy là ước mơ về một ngôi nhà công nghệ nơi tụi nhỏ được thỏa sức sáng tạo, theo đuổi đam mê và không từ bỏ. Trải qua 11 năm thành lập và phát triển, MindX đã vươn mình để trở thành hệ sinh thái giáo dục Công nghệ - Khởi nghiệp hàng đầu Đông Nam Á. Từ một lớp học lập trình miễn phí, MindX đã mở rộng với gần 50 cơ sở trên toàn quốc, đào tạo gần 50.000 học viên. Chúng tôi không ngừng nỗ lực đem lại cơ hội làm việc toàn cầu cho thế hệ trẻ Việt Nam, vượt xa khỏi phạm vi lãnh thổ để trở thành những nhà phát triển công nghệ xuất sắc.
+        </p>
+        <iframe width="640" height="360" src="https://www.youtube.com/embed/vCx9Vc4T7to" title="MindX corporate video - Official (full)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+</div>
+
+<script>
+function showDetail() {
+    document.getElementById("newsList").style.display = "none";
+    document.getElementById("newsDetail").style.display = "block";
+}
+
+function goBack() {
+    document.getElementById("newsDetail").style.display = "none";
+    document.getElementById("newsList").style.display = "block";
+}
+</script>
+
+
+</body>
+</html>
